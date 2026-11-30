@@ -17,7 +17,15 @@ A mobile app that helps you use food before it expires and share the food you ca
 
 ## About
 
-Many households throw away food because they forget what is in the fridge until it spoils. SaveBite keeps a list of your food and its expiry dates, and it reminds you before anything goes bad. When an item is about to expire, the app suggests recipes that use it, or you can share it with neighbors for free.
+SaveBite is a group project we made for our class.
+
+At home, food often goes to waste because we forget what is in the fridge until it spoils. At the same time, some families nearby could have used that food. We wanted to make an app that helps with both problems.
+
+SaveBite keeps a list of your food and its expiry dates, and it reminds you before anything goes bad. When an item is close to expiring, the app suggests recipes that use it, starting with the food that expires first. If you know you cannot finish it, you can share it with your community in one tap. Others can then reserve it and pick it up for free.
+
+The app also shows your impact: how many items you saved, how many you shared, and how much money you saved. We hope that seeing these numbers encourages people to waste less.
+
+The pantry works offline because everything is saved on the phone. Food sharing can stay on one phone for demos, or connect to Supabase so different phones see the same posts.
 
 **Course:** M096-ITWM106 · **Team:** Alpuerto · Pabellosa · Padolina
 
